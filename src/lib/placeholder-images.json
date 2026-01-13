@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A focused student studying at a desk with books and a laptop, with a glowing brain icon overlay.",
+      "imageUrl": "https://images.unsplash.com/photo-1596247290824-e9f12b8c574f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdHVkZW50JTIwc3R1ZHlpbmd8ZW58MHx8fHwxNzY4MzAyNjYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student studying"
+    },
+    {
+      "id": "feature-upload",
+      "description": "Close-up of a smartphone camera scanning a page from a textbook.",
+      "imageUrl": "https://images.unsplash.com/photo-1687969961099-d18051d05bc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwaG9uZSUyMHNjYW5uaW5nfGVufDB8fHx8MTc2ODMyNzM3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phone scanning"
+    },
+    {
+      "id": "feature-ai",
+      "description": "Abstract visualization of a neural network processing information.",
+      "imageUrl": "https://images.unsplash.com/photo-1644325349124-d1756b79dd42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxuZXVyYWwlMjBuZXR3b3JrfGVufDB8fHx8MTc2ODI5NDM2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neural network"
+    },
+    {
+      "id": "feature-track",
+      "description": "A clean dashboard showing charts and graphs of a student's progress.",
+      "imageUrl": "https://images.unsplash.com/photo-1659018966825-43297e655ccf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmQlMjBjaGFydHxlbnwwfHx8fDE3NjgyNTAyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard chart"
+    }
+  ]
 }
